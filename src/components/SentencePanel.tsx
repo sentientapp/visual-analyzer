@@ -256,7 +256,7 @@ export const SentencePanel = (props: SentencePanelProps) => {
   //console.debug('pgnData', pgnData)
   //let definition: Definition = pgnData.getDefinition()
   let definition = props.definition || pgnData.getDefinition()
-  
+
   return (
     <div
       style={{
